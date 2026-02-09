@@ -1,0 +1,2 @@
+# mental-health-tracker-version-1-only-detection-
+this particular model detects anxiety attacks, seizures, panic attacks and abnormalities. it was  created initially with processed with simulated real-time data , model uses all kinds of ml algorithms to detect spikes and  alerts the user. It works on the parameters and is the first version of the tracker without including hardware device / tracker
