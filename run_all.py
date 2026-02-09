@@ -1,0 +1,13 @@
+import subprocess, sys, time, os
+print("Starting FastAPI backend...")
+p1 = subprocess.Popen([sys.executable, "api.py"])
+time.sleep(2)
+print("Starting Streamlit device simulator...")
+p2 = subprocess.Popen(["streamlit", "run", "device_simulator_streamlit.py"])
+time.sleep(1)
+print("Starting Pygame hardware circuit simulator...")
+p3 = subprocess.Popen([sys.executable, "hardware_circuit_sim.py"])
+time.sleep(1)
+print("Starting client dashboard...")
+p4 = subprocess.Popen(["streamlit", "run", "app_client.py"])
+print("All started (processes are running in background). To stop them, terminate processes manually.")

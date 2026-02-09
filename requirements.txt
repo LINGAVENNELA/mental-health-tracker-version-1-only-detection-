@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+streamlit
+scikit-learn
+pandas
+numpy
+joblib
+shap
+requests
+imbalanced-learn
+pygame
+pillow
+python-multipart
+aiofiles
